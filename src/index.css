@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+/* Barlow */
+@font-face {
+  font-family: "Barlow";
+  src: url("./fonts/barlow/Barlow-Medium.ttf") format("truetype");
+  /* font-weight: 400; */
+}
+@font-face {
+  font-family: "Barlow";
+  src: url("./fonts/barlow/Barlow-Bold.ttf") format("truetype");
+  /* font-weight: 700; */
+}
+@font-face {
+  font-family: "Barlow";
+  src: url("./fonts/barlow/Barlow-Light.ttf") format("truetype");
+  /* font-weight: 300; */
+}
+
+/* Barlow Condensed */
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("./fonts/barlow-condensed/BarlowCondensed-Medium.ttf") format("truetype");
+  /* font-weight: 400; */
+}
+@font-face {
+  font-family: "Barlow Condensed";
+  src: url("./fonts/barlow-condensed/BarlowCondensed-Bold.ttf") format("truetype");
+  /* font-weight: 700; */
+}
+@font-face {
+  font-family: "Barlow";
+  src: url("./fonts/barlow/Barlow-Light.ttf") format("truetype");
+  /* font-weight: 300; */
+}
+
+/* Bellefair */
+@font-face {
+  font-family: "Bellefair";
+  src: url("./fonts/bellefair/Bellefair-Regular.ttf") format("truetype");
+}
+
+
+ :root {
+   --background-image-desktop-hero: url('/assets/home/background-home-desktop.jpg');
+  --background-image-mobile-hero: url('/assets/home/background-home-mobile.jpg');
+  --background-image-tablet-hero: url('/assets/home/background-home-tablet.jpg');
+
+  --background-image-desktop-destination: url('/assets/destination/background-destination-desktop.jpg');
+  --background-image-mobile-destination: url('/assets/destination/background-destination-mobile.jpg');
+  --background-image-tablet-destination: url('/assets/destination/background-destination-tablet.jpg');
+
+  --background-image-desktop-technology: url('/assets/technology/background-technology-desktop.jpg');
+  --background-image-mobile-technology: url('/assets/technology/background-technology-mobile.jpg');
+  --background-image-tablet-technology: url('/assets/technology/background-technology-tablet.jpg');
+
+  --background-image-desktop-crew: url('/assets/crew/background-crew-desktop.jpg');
+  --background-image-mobile-crew: url('/assets/crew/background-crew-mobile.jpg');
+  --background-image-tablet-crew: url('/assets/crew/background-crew-tablet.jpg'); 
+
+  /* --logo: url('/assets/Logo.png'); */
+}
+
+ @layer utilities {
+  /* .logo{
+    image: var(--logo);
+  } */
+
+ .bg-hero {
+    background-image: var(--background-image-mobile-hero);
+  }
+
+  .bg-destination {
+    background-image: var(--background-image-mobile-destination);
+  }
+
+  .bg-technology {
+    background-image: var(--background-image-mobile-technology);
+  }
+
+  .bg-crew {
+    background-image: var(--background-image-mobile-crew);
+  } 
+
+  @media (min-width: 768px) {
+    .bg-hero {
+      background-image: var(--background-image-tablet-hero);
+    }
+    .bg-destination {
+      background-image: var(--background-image-tablet-destination);
+    }
+    .bg-technology {
+      background-image: var(--background-image-tablet-technology);
+    }
+    .bg-crew {
+      background-image: var(--background-image-tablet-crew);
+    }
+  }  
+  
+  @media (min-width: 1440px) {
+    .bg-hero {
+      background-image: var(--background-image-desktop-hero);
+    }
+    .bg-destination {
+      background-image: var(--background-image-desktop-destination);
+    }
+    .bg-technology {
+      background-image: var(--background-image-desktop-technology);
+    }
+    .bg-crew {
+      background-image: var(--background-image-desktop-crew);
+    }
+  }
+
+   .text-preset-1 {
+    font-size: 150px;
+    line-height: 1; /* adjust if needed */
+  }
+  .text-preset-2 {
+    font-size: 100px;
+    line-height: 1.1;
+  }
+  .text-preset-3 {
+    font-size: 56px;
+    line-height: 1.2;
+  }
+  .text-preset-4 {
+    font-size: 32px;
+  }
+  .text-preset-5 {
+    font-size: 28px;
+  }
+
+  .subheading-1 {
+    font-size: 28px;
+    font-weight: 400; /* adjust */
+  }
+
+  .subheading-2 {
+    font-size: 14px;
+    letter-spacing: 2.35px;
+    text-transform: uppercase;
+  }
+
+  .body-text {
+    font-size: 18px;
+    line-height: 1.5;
+  }
+ }  
+
